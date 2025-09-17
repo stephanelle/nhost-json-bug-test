@@ -1,0 +1,45 @@
+Arguments: 
+  /Users/stephanelle/.nvm/versions/node/v23.1.0/bin/node /opt/homebrew/bin/yarn install
+
+PATH: 
+  /Users/stephanelle/.nvm/versions/node/v23.1.0/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Users/stephanelle/.nvm/versions/node/v23.1.0/bin:/Users/stephanelle/.yarn/bin:/Users/stephanelle/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/stephanelle/.yarn/bin
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  23.1.0
+
+Platform: 
+  darwin arm64
+
+Trace: 
+  Error: https://registry.yarnpkg.com/@nhost%2fcli: Not found
+      at params.callback [as _callback] (/opt/homebrew/lib/node_modules/yarn/lib/cli.js:66145:18)
+      at self.callback (/opt/homebrew/lib/node_modules/yarn/lib/cli.js:140890:22)
+      at Request.emit (node:events:507:28)
+      at Request.<anonymous> (/opt/homebrew/lib/node_modules/yarn/lib/cli.js:141862:10)
+      at Request.emit (node:events:507:28)
+      at IncomingMessage.<anonymous> (/opt/homebrew/lib/node_modules/yarn/lib/cli.js:141784:12)
+      at Object.onceWrapper (node:events:621:28)
+      at IncomingMessage.emit (node:events:519:35)
+      at endReadableNT (node:internal/streams/readable:1696:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+npm manifest: 
+  {
+    "name": "nhost-json-bug-test",
+    "version": "1.0.0",
+    "scripts": {
+      "dev": "nhost dev"
+    },
+    "devDependencies": {
+      "@nhost/cli": "latest"
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile

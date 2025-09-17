@@ -1,0 +1,8 @@
+version: 3
+functions:
+  node_version: 18
+
+traefik:
+  ports:
+    web: 8080
+    websecure: 8443
